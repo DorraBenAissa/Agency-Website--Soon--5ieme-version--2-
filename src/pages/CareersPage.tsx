@@ -10,10 +10,10 @@ import { FAQSection } from '../components/FAQSection';
 import { Footer } from '../components/Footer';
 import { SEO } from '../components/SEO';
 import { SERVER_URL } from '../utils/supabase/client';
-import marieImage from 'figma:asset/e52e4c179c6716cb6754912f644a937a623dd99b.png';
-import jeffImage from 'figma:asset/f1702cd78762361f151cf5764527d25492209944.png';
-import gautierImage from 'figma:asset/69f3b1af6e16f3f8262f03735160dde6c6b9f292.png';
-import soonLogoHeroImage from 'figma:asset/9d3306ca7fa12b8a2cdd24f72382e3e22e584811.png';
+import marieImage from '../assets/e52e4c179c6716cb6754912f644a937a623dd99b.png';
+import jeffImage from '../assets/f1702cd78762361f151cf5764527d25492209944.png';
+import gautierImage from '../assets/69f3b1af6e16f3f8262f03735160dde6c6b9f292.png';
+import soonLogoHeroImage from '../assets/9d3306ca7fa12b8a2cdd24f72382e3e22e584811.png';
 
 export default function CareersPage() {
   const [openPositions, setOpenPositions] = useState<any[]>([

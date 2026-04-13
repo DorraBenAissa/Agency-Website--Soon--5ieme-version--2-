@@ -10,12 +10,12 @@ import { Footer } from '../components/Footer';
 import { IntermediateCTA } from '../components/offers/IntermediateCTA';
 import { articles as defaultArticles } from '../data/articles';
 import { SERVER_URL } from '../utils/supabase/client';
-import marieImage from 'figma:asset/e52e4c179c6716cb6754912f644a937a623dd99b.png';
-import jeffImage from 'figma:asset/f1702cd78762361f151cf5764527d25492209944.png';
-import julieImage from 'figma:asset/b403f5e928212abcbe3c6cfe221b6648b470ad67.png';
-import marionImage from 'figma:asset/71dde5f014ba61b3a2daadf826c430578c81a8b4.png';
-import morganImage from 'figma:asset/9e52c97b47a3017d7bc19c6d2c00bab32b92367f.png';
-import gautierImage from 'figma:asset/dbd3f5ebdfc720c12aed89b85132ba1f435cfd52.png';
+import marieImage from '../assets/e52e4c179c6716cb6754912f644a937a623dd99b.png';
+import jeffImage from '../assets/f1702cd78762361f151cf5764527d25492209944.png';
+import julieImage from '../assets/b403f5e928212abcbe3c6cfe221b6648b470ad67.png';
+import marionImage from '../assets/71dde5f014ba61b3a2daadf826c430578c81a8b4.png';
+import morganImage from '../assets/9e52c97b47a3017d7bc19c6d2c00bab32b92367f.png';
+import gautierImage from '../assets/dbd3f5ebdfc720c12aed89b85132ba1f435cfd52.png';
 
 import { useParams } from 'react-router';
 
