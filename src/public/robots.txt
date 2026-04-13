@@ -1,0 +1,22 @@
+# Soon Agency - robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://soon-agency.com/sitemap.xml
+
+# Disallow admin pages
+Disallow: /admin/
+Disallow: /dashboard/
+
+# Disallow API endpoints
+Disallow: /api/
+
+# Allow important pages
+Allow: /domaine/
+Allow: /offre/
+Allow: /cas-clients/
+Allow: /blog/
+Allow: /agence/
+Allow: /contact/
