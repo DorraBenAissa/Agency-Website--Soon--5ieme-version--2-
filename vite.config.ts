@@ -92,7 +92,7 @@ function figmaAssetResolver() {
 }
 
 export default defineConfig({
-  base: '/Agency-Website--Soon--5ieme-version--2-/',
+  base: '/',
   plugins: [react(), tailwindcss(), figmaAssetResolver()],
   resolve: {
     extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
